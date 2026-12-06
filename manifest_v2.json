@@ -127,6 +127,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "Dot Ring",
+        "description": "DOT RING — black-and-white broken-ring dot matrix, dot digits\nA recreation of CMF dot: a white broken ring wraps around the dot-digit time. Minimal design, free to grab\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform\n\nChangelog\n10.27 Pro version: the AOD time and date moved to the exact center of the screen; they used to sit too low\n10.26 Pro version: the time moved to the center; it used to be a little to the left. Steps in the bottom right was replaced with heart rate, and \"st\" was added after the step count\n10.18 Added Xiaomi Smart Band 9 Pro / 10 Pro, with a separate layout for the square screen"
+      },
+      "ja": {
+        "name": "ドットリング Dot Ring",
+        "description": "DOT RING — 白黒の途切れたリングのドットマトリクス、ドット数字\nCMF dot の再現です。白い途切れたリングがドットの時刻を囲みます。シンプルなデザインで、無料でお使いいただけます\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています\n更新：REDMI Watch 6 版を追加しました\n小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます\n\n更新履歴\n10.27 Pro 版：常時表示(AOD)の時刻と日付を画面の真ん中に移しました。以前は下寄りでした\n10.26 Pro 版：時刻を真ん中に移しました。以前は少し左寄りでした。右下の Steps を心拍数に替え、歩数の後ろに st を付けました\n10.18 Xiaomi Smart Band 9 Pro / 10 Pro を追加し、四角い画面用に別レイアウトにしました"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
